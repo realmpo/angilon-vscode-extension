@@ -1,0 +1,55 @@
+{
+  "$schema": "https://githubusercontent.com",
+  "name": "Angilon",
+  "patterns": [
+    {
+      "name": "comment.block.triple-number-sign.angilon",
+      "begin": "###",
+      "end": "###"
+    },
+    {
+      "name": "comment.block.angilon",
+      "begin": "^\\s*@@([a-zA-Z0-9]+|\\*)>\\s*$",
+      "end": "^\\s*@@YAG>\\s*$"
+    },
+    {
+      "name": "comment.line.double-number-sign.angilon",
+      "match": "##.*$"
+    },
+    {
+      "name": "constant.language.boolean.angilon",
+      "match": "\\b(TRUE|FALSE)\\b"
+    },
+    {
+      "name": "constant.language.special.angilon",
+      "match": "\\b(NULL|UNDEFINED|INFINITY)\\b|-INFINITY\\b"
+    },
+    {
+      "name": "keyword.control.angilon",
+      "match": "\\b(if|else|while|return)\\b"
+    },
+    {
+      "name": "support.function.angilon",
+      "match": "\\b(pline|readFile|json|splitGet)\\b"
+    },
+    {
+      "name": "variable.parameter.named.angilon",
+      "match": "\\b[a-zA-Z_][a-zA-Z0-9_]*(?=\\s*=)"
+    },
+    {
+      "name": "constant.numeric.angilon",
+      "match": "\\b\\d+\\b"
+    },
+    {
+      "name": "string.quoted.double.angilon",
+      "begin": "\"",
+      "end": "\""
+    },
+    {
+      "name": "string.quoted.single.angilon",
+      "begin": "'",
+      "end": "'"
+    }
+  ],
+  "scopeName": "source.angilon"
+}

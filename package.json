@@ -1,0 +1,59 @@
+{
+  "name": "angilon-lang",
+  "version": "1.0.0",
+  "publisher": "developer",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "browser": "./extension.js",
+  "contributes": {
+    "languages": [{
+      "id": "angilon",
+      "aliases": ["Angilon", "angilon"],
+      "extensions": [".angilon"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "angilon",
+      "scopeName": "source.angilon",
+      "path": "./syntaxes/angilon.tmLanguage.json"
+    }],
+    "snippets": [{
+      "language": "angilon",
+      "path": "./snippets/angilon.code-snippets"
+    }],
+    "configurationDefaults": {
+      "editor.tokenColorCustomizations": {
+        "textMateRules": [
+          {
+            "scope": "comment.block.angilon",
+            "settings": {
+              "foreground": "#cfb46b"
+            }
+          },
+          {
+            "scope": [
+              "comment.line.double-number-sign.angilon",
+              "comment.block.triple-number-sign.angilon"
+            ],
+            "settings": {
+              "foreground": "#808080"
+            }
+          },
+          {
+            "scope": "constant.language.boolean.angilon",
+            "settings": {
+              "foreground": "#2e729f"
+            }
+          },
+          {
+            "scope": "constant.language.special.angilon",
+            "settings": {
+              "foreground": "#d82815"
+            }
+          }
+        ]
+      }
+    }
+  }
+}
